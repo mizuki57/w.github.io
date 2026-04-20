@@ -1,0 +1,298 @@
+body {
+  margin: 0;
+  font-family: "Hiragino Kaku Gothic ProN", sans-serif;
+  background: #fff7fb;
+  color: #555;
+}
+
+/* ヘッダー */
+header {
+  background: #ffe4f0;
+  padding: 15px 30px;
+  position: sticky;
+  top: 0;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+}
+
+nav a {
+  text-decoration: none;
+  color: #666;
+  margin-left: 20px;
+  font-weight: bold;
+}
+
+/* セクション */
+section {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+/* Works一覧 */
+.works-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.work-item {
+  background: #fff;
+  border-radius: 20px;
+  padding: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  transition: 0.3s;
+}
+
+.work-item:hover {
+  transform: translateY(-5px);
+}
+
+.work-item img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* 詳細ページ */
+.detail img {
+  width: 100%;
+  max-width: 600px;
+  border-radius: 20px;
+}
+
+.btn {
+  display: inline-block;
+  background: #ffb6d9;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 20px;
+  margin-top: 10px;
+  text-decoration: none;
+}
+
+.card {
+  background: #fff;
+  border-radius: 20px;
+  padding: 20px;
+  margin: 20px auto;
+  max-width: 600px;
+
+  /* ふわふわ感 */
+  box-shadow: 0 4px 12px rgba(255, 182, 217, 0.3);
+
+  /* 枠っぽさ */
+  border: 2px solid #ffe4f0;
+}
+
+/* 見出しも可愛く */
+h2 {
+  color: #ff8fc4;
+}
+
+
+.kakomi {
+  position: relative;
+  margin: 30px auto;
+  padding: 25px;
+  max-width: 600px;
+
+  background: #fff;
+  border: 2px dashed #ffcce6; /* ← ここが可愛いポイント */
+  border-radius: 20px;
+
+  box-shadow: 0 5px 15px rgba(255, 182, 217, 0.2);
+}
+
+/* 見出しリボン風 */
+.kakomi::before {
+  content: "♡";
+  position: absolute;
+  top: -12px;
+  left: 20px;
+  background: #fff7fb;
+  padding: 0 8px;
+  color: #ff8fc4;
+  font-size: 18px;
+}
+
+.main-visual {
+  position: relative;
+  background-image: url("photo.png");
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+
+  color: white;
+}
+
+.main-visual::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    rgba(255, 182, 217, 0.4),
+    rgba(255, 182, 217, 0.2)
+  );
+}
+
+.main-visual h1,
+.main-visual p {
+  position: relative;
+}
+
+
+
+/* 全体 */
+body {
+  margin: 0;
+  font-family: "Hiragino Kaku Gothic ProN", sans-serif;
+  background: linear-gradient(#fff7fb, #ffe4f0);
+  color: #555;
+}
+
+/* ヘッダー */
+header {
+  background: rgba(255,255,255,0.8);
+  backdrop-filter: blur(10px);
+  padding: 15px 30px;
+  position: sticky;
+  top: 0;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-weight: bold;
+}
+
+nav a {
+  text-decoration: none;
+  color: #666;
+  margin-left: 20px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #ff8fc4;
+}
+
+/* メインカード */
+.detail {
+  max-width: 800px;
+  margin: 80px auto;
+  padding: 40px;
+
+  background: white;
+  border-radius: 30px;
+
+  box-shadow: 0 10px 40px rgba(255, 182, 217, 0.2);
+
+  text-align: center;
+}
+
+/* 画像 */
+.detail img {
+  width: 100%;
+  max-width: 500px;
+  border-radius: 20px;
+
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  margin-bottom: 20px;
+
+  transition: 0.3s;
+}
+
+.detail img:hover {
+  transform: scale(1.03);
+}
+
+/* タイトル */
+.detail h2 {
+  font-size: 32px;
+  color: #ff8fc4;
+  margin-bottom: 10px;
+}
+
+/* 情報 */
+.info {
+  margin-bottom: 20px;
+  line-height: 1.8;
+}
+
+/* ボタン */
+.btn {
+  display: inline-block;
+  margin-top: 10px;
+
+  background: linear-gradient(135deg, #ffb6d9, #ff8fc4);
+  color: white;
+
+  padding: 12px 25px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(255, 182, 217, 0.4);
+}
+
+/* コンテンツ */
+.content {
+  margin-top: 40px;
+  text-align: left;
+}
+
+/* 小見出し */
+.detail h3 {
+  margin-top: 30px;
+  color: #ff8fc4;
+  position: relative;
+}
+
+.detail h3::after {
+  content: "";
+  display: block;
+  width: 90px;
+  height: 3px;
+  background: #ffb6d9;
+  margin-top: 5px;
+  border-radius: 10px;
+}
+
+
+.main {
+  text-align: center;
+}
+
+.girly_btn_5 {
+  display: inline-block;
+  text-align: center;
+  text-decoration: none;
+
+  color: #fff;
+  background: #f08080;
+
+  padding: 15px 25px;   /* ← テキスト用に変更 */
+  margin: 10px;
+
+  border-radius: 30px;  /* ← 丸じゃなくてふんわり角丸 */
+  box-shadow: 0 0 0 5px #f08080, 0 2px 3px 5px rgba(0,0,0,0.2);
+  border: 2px dashed #fff;
+}
+
